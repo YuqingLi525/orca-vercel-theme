@@ -1,9 +1,9 @@
 {
   "manifestVersion": 2,
   "id": "vercel-dark-theme",
-  "name": "Vercel Dark",
-  "version": "0.1.0",
-  "description": "True-black Vercel Dark UI, chat, syntax, and terminal theme for Orca based on the Geist / dsh-opencode-palette Vercel palette.",
+  "name": "Vercel Themes",
+  "version": "0.2.0",
+  "description": "Vercel Light & Dark UI, chat, syntax, and terminal themes for Orca based on the Geist / dsh-opencode-palette Vercel palette.",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.246"
@@ -15,6 +15,16 @@
         "id": "vercel-dark",
         "title": "Vercel Dark",
         "path": "themes/vercel-dark.json"
+      },
+      {
+        "id": "vercel-dark-soft",
+        "title": "Vercel Dark (Soft)",
+        "path": "themes/vercel-dark-soft.json"
+      },
+      {
+        "id": "vercel-light",
+        "title": "Vercel Light",
+        "path": "themes/vercel-light.json"
       }
     ],
     "terminalThemes": [
@@ -22,6 +32,16 @@
         "id": "vercel-dark",
         "title": "Vercel Dark",
         "path": "terminal/vercel-dark.json"
+      },
+      {
+        "id": "vercel-dark-soft",
+        "title": "Vercel Dark (Soft)",
+        "path": "terminal/vercel-dark-soft.json"
+      },
+      {
+        "id": "vercel-light",
+        "title": "Vercel Light",
+        "path": "terminal/vercel-light.json"
       }
     ]
   },
