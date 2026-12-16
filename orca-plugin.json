@@ -5,6 +5,7 @@
   "version": "0.2.0",
   "description": "Vercel Light & Dark UI, chat, syntax, and terminal themes for Orca based on the Geist / dsh-opencode-palette Vercel palette.",
   "license": "MIT",
+  "repository": "https://github.com/YuqingLi525/orca-vercel-theme",
   "engines": {
     "orca": ">=1.4.246"
   },

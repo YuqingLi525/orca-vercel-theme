@@ -17,7 +17,7 @@ Each theme includes both an **App UI + Syntax + Chat theme** and a matching **Te
 ### Install from GitHub
 
 ```sh
-orca plugin install https://github.com/<your-username>/orca-vercel-dark-theme.git
+orca plugin install https://github.com/YuqingLi525/orca-vercel-theme.git
 ```
 
 ### Install from local folder
